@@ -1,0 +1,20 @@
+<mxfile host="app.diagrams.net" version="24.0.0">
+  <diagram id="crd" name="CRD">
+    <mxGraphModel dx="1260" dy="700" grid="1" gridSize="10" page="1" pageWidth="1260" pageHeight="700">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="b" value="&lt;b&gt;branches&lt;/b&gt;&lt;hr/&gt;_id, name, city, address, phone, capacity" style="whiteSpace=wrap;html=1;align=left;spacingLeft=8;fillColor=#dae8fc;strokeColor=#2b4c7e;" vertex="1" parent="1"><mxGeometry x="40" y="60" width="260" height="160" as="geometry"/></mxCell>
+        <mxCell id="c" value="&lt;b&gt;cars&lt;/b&gt;&lt;hr/&gt;_id, plateNumber, make, model, year, category, dailyRate, mileageKm, status&lt;br/&gt;[Ext Ref] branch { branchId, name, city }&lt;br/&gt;[Subset last 5] recentMaintenance [ ]" style="whiteSpace=wrap;html=1;align=left;spacingLeft=8;fillColor=#dae8fc;strokeColor=#2b4c7e;" vertex="1" parent="1"><mxGeometry x="420" y="60" width="360" height="200" as="geometry"/></mxCell>
+        <mxCell id="m" value="&lt;b&gt;maintenance&lt;/b&gt;&lt;hr/&gt;_id, carId, serviceType, serviceDate, odometerKm, workshop, cost, notes" style="whiteSpace=wrap;html=1;align=left;spacingLeft=8;fillColor=#dae8fc;strokeColor=#2b4c7e;" vertex="1" parent="1"><mxGeometry x="900" y="60" width="280" height="180" as="geometry"/></mxCell>
+        <mxCell id="u" value="&lt;b&gt;customers&lt;/b&gt;&lt;hr/&gt;_id, fullName, email, phone, createdAt&lt;br/&gt;preferredBranchIds [ObjectId] (max 5)&lt;br/&gt;[Embed 1:1] driverLicense { number, expiresAt, verified }" style="whiteSpace=wrap;html=1;align=left;spacingLeft=8;fillColor=#dae8fc;strokeColor=#2b4c7e;" vertex="1" parent="1"><mxGeometry x="40" y="370" width="320" height="190" as="geometry"/></mxCell>
+        <mxCell id="r" value="&lt;b&gt;rentals&lt;/b&gt;&lt;hr/&gt;_id, pickupBranchId, returnBranchId, startDate, endDate, status, totalPrice, createdAt&lt;br/&gt;[Ext Ref] customer { customerId, fullName, phone }&lt;br/&gt;[Ext Ref] car { carId, plateNumber, make, model }&lt;br/&gt;[Embed 0-5] addons [ { name, dailyFee } ]" style="whiteSpace=wrap;html=1;align=left;spacingLeft=8;fillColor=#dae8fc;strokeColor=#2b4c7e;" vertex="1" parent="1"><mxGeometry x="460" y="370" width="720" height="200" as="geometry"/></mxCell>
+        <mxCell id="a1" value="N:1" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;" edge="1" parent="1" source="c" target="b"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a2" value="N:1" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;" edge="1" parent="1" source="m" target="c"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a3" value="M:N (max 5)" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;" edge="1" parent="1" source="u" target="b"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a4" value="N:1" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;" edge="1" parent="1" source="r" target="u"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a5" value="N:1" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;" edge="1" parent="1" source="r" target="c"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a6" value="N:1" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;" edge="1" parent="1" source="r" target="b"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

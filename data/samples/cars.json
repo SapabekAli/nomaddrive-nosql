@@ -1,0 +1,32 @@
+{
+  "_id": { "$oid": "67c8b3e21f4a9c20d8e20105" },
+  "plateNumber": "742 KZA 01",
+  "make": "Hyundai",
+  "model": "Tucson",
+  "year": 2024,
+  "category": "suv",
+  "dailyRate": { "$numberDecimal": "38000.00" },
+  "mileageKm": 32450,
+  "status": "available",
+  "branch": {
+    "branchId": { "$oid": "67c8a1f49b2e4d10a3f10001" },
+    "name": "Astana Airport",
+    "city": "Astana"
+  },
+  "recentMaintenance": [
+    {
+      "maintenanceId": { "$oid": "67e1e9b62a8d4c50b7f50914" },
+      "serviceType": "oil_change",
+      "serviceDate": { "$date": "2026-03-18T14:30:00Z" },
+      "odometerKm": 30120,
+      "cost": { "$numberDecimal": "55000.00" }
+    },
+    {
+      "maintenanceId": { "$oid": "67b2e4a19c6d3e50a4b50311" },
+      "serviceType": "tire_change",
+      "serviceDate": { "$date": "2025-11-04T11:15:00Z" },
+      "odometerKm": 23400,
+      "cost": { "$numberDecimal": "18000.00" }
+    }
+  ]
+}

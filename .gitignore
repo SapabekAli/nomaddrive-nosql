@@ -1,0 +1,6 @@
+# Keep GitHub repo clean with required course artifacts (docs/a3/ and data/samples/)
+build_report.py
+export_pdf.py
+report_source.html
+*.pdf
+__pycache__/

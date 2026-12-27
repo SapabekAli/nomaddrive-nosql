@@ -1,0 +1,10 @@
+{
+  "_id": { "$oid": "67e1e9b62a8d4c50b7f50914" },
+  "carId": { "$oid": "67c8b3e21f4a9c20d8e20105" },
+  "serviceType": "oil_change",
+  "serviceDate": { "$date": "2026-03-18T14:30:00Z" },
+  "odometerKm": 30120,
+  "workshop": "Astana AutoTech",
+  "cost": { "$numberDecimal": "55000.00" },
+  "notes": "30,000 km oil and filter change."
+}

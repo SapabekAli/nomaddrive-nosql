@@ -1,0 +1,16 @@
+{
+  "_id": { "$oid": "67c8c5d94e7b2a30f1c30412" },
+  "fullName": "Daniyar Suleimenov",
+  "email": "d.suleimenov@mail.kz",
+  "phone": "+7-701-482-19-34",
+  "driverLicense": {
+    "number": "KZ-04829173",
+    "expiresAt": { "$date": "2031-06-15T00:00:00Z" },
+    "verified": true
+  },
+  "preferredBranchIds": [
+    { "$oid": "67c8a1f49b2e4d10a3f10001" },
+    { "$oid": "67c8a1f49b2e4d10a3f10002" }
+  ],
+  "createdAt": { "$date": "2025-05-12T13:20:00Z" }
+}

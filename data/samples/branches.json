@@ -1,0 +1,8 @@
+{
+  "_id": { "$oid": "67c8a1f49b2e4d10a3f10001" },
+  "name": "Astana Airport",
+  "city": "Astana",
+  "address": "Kabanbay Batyr Ave 119",
+  "phone": "+7-7172-55-01-90",
+  "capacity": 60
+}
